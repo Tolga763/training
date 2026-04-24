@@ -27,6 +27,8 @@ params {
 workflow {
 
     main:
+    // create a channel for inputs
+    greeting_ch = channel.of('Hello Channels!')
     // emit a greeting
     sayHello(params.input)
 
